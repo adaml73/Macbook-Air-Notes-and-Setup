@@ -21,3 +21,7 @@ defaults -currentHost delete -g AppleFontSmoothing
 Will need to restart for change to be applied
 
 I'll work with this for a bit and update here if I noticed any improvement
+
+## Updates 5/30/2026
+Still testing the above, this has seemed to really help. 
+Will continue to use for a bit longer and see if any additional changes are needed
